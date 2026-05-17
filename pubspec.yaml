@@ -1,0 +1,36 @@
+name: offline_question_solver
+description: 离线拍照搜题助手手机端 APP
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI 及基础工具
+  cupertino_icons: ^1.0.2
+  
+  # 文件选择与图片选择
+  file_picker: ^8.0.3
+  image_picker: ^1.1.2
+  
+  # Excel 解析
+  excel: ^4.0.3
+  
+  # 离线 OCR (Google ML Kit)
+  google_mlkit_text_recognition: ^0.14.0
+  
+  # 字符串模糊匹配
+  string_similarity: ^2.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
